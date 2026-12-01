@@ -1,0 +1,484 @@
+.quiz {
+    min-height : 100vh;
+    background: #f3f5f2;
+    color: #1c2b24;
+}
+
+.quiz-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 80px;
+    background: #ffffff;
+    border-bottom: 1px solid #e2e7e3;
+}
+
+.header-kiri {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.quiz-logo {
+    height: 32px;
+}
+
+.header-judul {
+    font-size: 13px;
+    color: #5b6660;
+}
+
+.profil {
+    position: relative;
+}
+
+.profil-tombol {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 4px 12px 4px 4px;
+    border: 1px solid #e2e7e3;
+    border-radius: 999px;
+    background: #ffffff;
+    font-family: inherit;
+    color: #1c2b24;
+    cursor: pointer;
+    transition: border-color 0.15s;
+}
+
+.profil-tombol:hover {
+    border-color: #087f5b;
+}
+
+.avatar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #087f5b;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.avatar.besar {
+    width: 44px;
+    height: 44px;
+    font-size: 15px;
+}
+
+.profil-nama {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.panah {
+    color: #5b6660;
+    transition: transform 0.2s;
+}
+
+.panah.putar {
+    transform: rotate(180deg);
+}
+
+.profil-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    z-index: 10;
+    width: 260px;
+    padding: 8px;
+    border: 1px solid #e2e7e3;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 12px 32px rgba(28, 43, 36, 0.12);
+}
+
+.profil-menu-atas {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    margin-bottom: 4px;
+    border-bottom: 1px solid #e2e7e3;
+}
+
+.profil-info {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.profil-nama-lengkap {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.profil-email {
+    overflow: hidden;
+    font-size: 12px;
+    color: #5b6660;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.menu-keluar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 10px 12px;
+    border: none;
+    border-radius: 8px;
+    background: none;
+    font-family: inherit;
+    font-size: 14px;
+    color: #c0362c;
+    cursor: pointer;
+}
+
+.menu-keluar:hover {
+    background: #fdf2f1;
+}
+
+/*======= isi =======*/
+
+.quiz-isi {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 56px 48px;
+}
+
+.quiz-info {
+    text-align: center;
+    color: #6b7280;
+}
+
+.sesi {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 32px;
+    align-items: start;
+}
+
+/*====== kartu soal ===== */
+
+.kartu-soal {
+    padding: 32px 40px;
+    border: 1px solid #e2e7e3;
+    border-radius: 12px;
+    background: #ffffff;
+}
+
+.soal-atas{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.quiz-kategori {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #0b7f5a;
+}
+
+.nomor-soal {
+    margin: 0 0 8px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #5b6660;
+}
+
+.nomor-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+}
+
+.nomor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 44px;
+    border: 1px solid #e2e7e3;
+    border-radius: 8px;
+    background: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+    color: #9aa39e;
+    transition: all 0.2s;
+}
+
+.nomor.terjawab {
+    border-color: #2f7d5b;
+    background: #2f7d5b;
+    color: #ffffff;
+}
+
+.nomor.aktif {
+    border: 2px solid #2f7d5b;
+    color: #2f7d5b;
+    font-weight: 700;
+}
+
+.quiz-pertanyaan {
+    margin: 0 0 32px;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.45;
+}
+
+.quiz-pilihan{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.tombol-pilihan {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 18px;
+    border: 1px solid #dde3de;
+    border-radius: 8px;
+    background: #ffffff;
+    font-family: inherit;
+    font-size: 15px;
+    text-align: left;
+    color: #1c2b24;
+    cursor: pointer;
+    transition: all 0.15s;
+}
+
+.huruf{
+    display: flex;
+    flex-shrink: 0;
+    justify-content: center;
+    align-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #f1f4f2;
+    font-size: 13px;
+    font-weight: 600;
+    color: #5b6660;
+    transition: all 0.15s;
+}
+
+.tombol-pilihan:hover {
+    border-color: #087f5b;
+    background: #087f5b;
+    color: #ffffff;
+}
+
+.tombol-pilihan:hover .huruf {
+    background: #ffffff;
+    color: #087f5b;
+}
+
+.petunjuk{
+    margin: 32px 0 0;
+    font-size: 13px;
+    color: #5b6660;
+}
+
+/*=====Panel Samping =====*/
+.panel {
+    padding: 28px;
+    border: 1px solid #e2e7e3;
+    border-radius: 12px;
+    background: #ffffff;
+}
+
+.panel-label {
+    margin: 0 0 8px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    color: #5b6660;
+}
+
+.panel-timer{
+    display: flex;
+    align-items: center;
+    gap: 12x;
+    margin: 12 0 24px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid #e2e7e3;
+    font-size: 44px;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -1px;
+    color: #087f5b;
+    font-variant-numeric: tabular-nums;
+}
+
+.panel-timer.menipis {
+    color: #c0362c;
+}
+
+.ikon-jam {
+    font-size: 40px;
+}
+
+.panel-baris {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 14px;
+    color: #5b6660;
+}
+
+.panel-baris strong {
+    color: #1c2b24;
+}
+
+.panel-baris strong.hijau {
+    color: #087f5b;
+}
+
+.progres-bar {
+    height: 6px;
+    margin: 16px 0 28px;
+    border-radius: 999px;
+    background: #e2e7e3;
+    overflow: hidden;
+}
+
+.progres-isi {
+    height: 100%;
+    background: #087f5b;
+    transition: width 0.3s;
+}
+
+
+.panel-catatan{
+    margin: 20px 0 0;
+    font-size: 12px;
+    text-align: center;
+    color: #5b6660;
+}
+
+/*=====Tombol=====*/
+
+.tombol-utama{
+    margin-top: 16px;
+    padding: 12px 16px;
+    border: none;
+    border-radius: 6px;
+    background: #087f5b;
+    font-family: inherit;
+    font-weight: 600;
+    color: #ffffff;
+    cursor: pointer;
+    box-shadow: none;
+}
+
+.lebar{
+    width: 100%;
+}
+
+/*=========Hasil========*/
+.hasil{
+    max-width: 560px;
+    margin: 0 auto;
+}
+
+.hasil-judul{
+    margin: 0 0 8px;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.hasil-sub{
+    margin: 0 0 32px;
+    font-size: 15px;
+    color: #5b6660;
+}
+
+.hasil-kartu{
+    padding: 28px;
+    border: 1px solid #e2e7e3;
+    border-radius: 12px;
+    background: #ffffff;
+}
+
+.hasil-label{
+    margin: 0 0 24px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #5b6660;
+}
+
+.hasil-lingkaran{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 160px;
+    height: 160px;
+    margin: 0 auto;
+    border-radius: 50%;
+}
+
+.hasil-lingkaran-dalam{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 136px;
+    height: 136px;
+    border-radius: 50%;
+    background: #ffffff;
+}
+
+.hasil-lingkaran-dalam strong{
+    font-size: 32px;
+    color: #087f5b;
+}
+
+.hasil-lingkaran-dalam span{
+    font-size: 13px;
+    color: #5b6660;
+}
+
+.hasil-ringkas {
+    margin: 20px 0 24px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #e2e7e3;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.hasil-baris {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    font-size: 14px;
+    color: #5b6660;
+}
+
+.hasil-baris strong {
+    font-size: 18px;
+    color: #1c2b24;
+}
+
+.hasil-baris strong.hijau {
+    color: #087f5b;
+}
+
+.hasil-baris strong.merah {
+    color: #c0362c;
+}
+
+.hasil-kosong{
+    margin: 0 0 8px;
+    font-size: 12px;
+    color: #8a5a00;
+}
