@@ -487,10 +487,9 @@
     .quiz-header {
         padding: 14px 20px;
     }
-}
 
 .quiz-isi {
-    padding: 24px 26px;
+    padding: 24px 16px;
 }
 
 .sesi {
@@ -512,4 +511,5 @@
 
 .profil-nama{
     display: none;
+}
 }
