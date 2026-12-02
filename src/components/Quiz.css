@@ -306,8 +306,8 @@
 .panel-timer{
     display: flex;
     align-items: center;
-    gap: 12x;
-    margin: 12 0 24px;
+    gap: 12px;
+    margin: 12px 0 24px;
     padding-bottom: 28px;
     border-bottom: 1px solid #e2e7e3;
     font-size: 44px;
@@ -487,6 +487,7 @@
     .quiz-header {
         padding: 14px 20px;
     }
+}
 
 .quiz-isi {
     padding: 24px 26px;
@@ -511,5 +512,4 @@
 
 .profil-nama{
     display: none;
-}
 }

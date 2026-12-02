@@ -157,3 +157,28 @@
     opacity: 0.6;
     cursor: wait;
 }
+
+@media (max-width: 900px){
+    .login{
+        flex-direction: column;
+    }
+
+    .login-kanan {
+        display: none;
+    }
+
+    .login-kiri {
+        flex: 1;
+        width: 100%;
+        padding: 24px;
+    }
+
+    .login-form {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .login-form h1 {
+        font-size: 26px;
+    }
+}
