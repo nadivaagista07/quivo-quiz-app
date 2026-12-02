@@ -164,7 +164,19 @@
     }
 
     .login-kanan {
+        order: -1;
+        align-items: center;
+        padding: 24px;
+    }
+
+    .login-tagline,
+    .login-quote{
         display: none;
+    }
+
+    .login-ilustrasi{
+        width: 160px;
+        margin: 0 auto;
     }
 
     .login-kiri {
